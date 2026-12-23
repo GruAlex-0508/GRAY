@@ -97,10 +97,10 @@ Training images are resized, optionally randomly cropped and flipped, then norma
 
 ## Requirements
 
-Install Python dependencies such as:
+Install the Python dependencies:
 
 ```bash
-pip install torch torchvision pillow numpy tqdm
+pip install -r requirements.txt
 ```
 
 CUDA is optional. Training and inference automatically use CUDA when it is available.
